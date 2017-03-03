@@ -2,6 +2,16 @@ Welcome to the BigData4DotNet wiki!
 
 This wiki is a tutorial for C#.net developers to start with Apache Big Data Stack.
 
+The whole Apache Hadoop stack is almost all about java/scala while scala is also on top of java. To prepare the environment, the system environment variables need to be done after untar the downloaded *.tar.gz files from apache.
+
+run cmd, and type set
+```shell
+set
+```
+[[BigData4DotNet/img/envariables.png]]
+
+Notice: the java_home cannot contain space in the path otherwise it may cause issues.
+
 1. Configuration
 
 2. Manage Services
