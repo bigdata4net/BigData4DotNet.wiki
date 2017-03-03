@@ -11,8 +11,10 @@ The mapred.cmd actually provide more functions than history server, to find out,
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/mapredcmd.PNG]]
 
 Once the service is up, browser to http://localhost:19888/jobhistory
-19888 is default, and can be changed by mapreduce.jobhistory.webapp.address in mapred.xml
-The RPC endpoint is defined by mapreduce.jobhistory.address in mapred.xml
+```c++
+//19888 is the default port, and can be changed by mapreduce.jobhistory.webapp.address in mapred.xml
+//The RPC port is default to 10020, can be changed by mapreduce.jobhistory.address in mapred.xml
+```
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/historyserverui.PNG]]
 
 
