@@ -86,5 +86,3 @@ NameNode, DataNode, ResourceManager, NodeManager
 
 Wait a few seconds to let the server warm up, then can see the UI from namenode:
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/50070P1.PNG]]
-[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/50070P2.PNG]]
-
