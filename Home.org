@@ -8,7 +8,7 @@ run cmd, and type set
 ```shell
 set
 ```
-[[https://github.com/bigfunfork/BigData4DotNet/wiki/BigData4DotNet-img-envariables.png]]
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/envariables.png]]
 
 Notice: the java_home cannot contain space in the path otherwise it may cause issues.
 
