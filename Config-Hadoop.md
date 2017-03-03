@@ -74,3 +74,13 @@ The minimum configuration is yarn.nodemanager.aux-services. The options can be m
     <value>C:/Users/myusername/staging</value>
   </property>
 ```
+After those settings done, 
+
+```shell
+cd C:\BIGDATA\hadoop-2.7.3\sbin
+start-all.cmd
+```
+This will start four shell windows:
+NameNode, DataNode, ResourceManager, NodeManager
+
+[[https://github.com/bigfunfork/BigData4DotNet/blob/master/img/hadoopProcess.PNG?raw=true]]
