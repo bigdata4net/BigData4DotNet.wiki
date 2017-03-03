@@ -6,7 +6,9 @@ HBase depends on it to store the index
 
 Kafka depends on it to store the offset of subscriber groups.
 
-Unlike the other projects in the hadoop stack, its configuration file is not in xml format, but markdown syntax.
+Unlike the other projects in the hadoop stack, its configuration file is not in xml format, but markdown syntax. The minimum config items are 
+dataDir=C:/BIGDATA/zookeeper-3.4.9/data
+clientPort=2181
 
 ```markdown
 # The number of milliseconds of each tick
