@@ -83,3 +83,8 @@ start-all.cmd
 This will start four shell windows:
 NameNode, DataNode, ResourceManager, NodeManager
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/hadoopProcess.PNG]]
+
+Wait a few seconds to let the server warm up, then can see the UI from namenode:
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/50070P1.PNG]]
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/50070P2.PNG]]
+
