@@ -1,6 +1,10 @@
-1. [Configuration](https://github.com/bigfunfork/BigData4DotNet/wiki/Configuration)
-2. Manage Services
-3. Hello world
-4. Real Project
-5. Trouble Shooting
-6. In-depth
+# [Configuration](https://github.com/bigfunfork/BigData4DotNet/wiki/Configuration)
+*1. [Hadoop](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Hadoop)
+*2. [ZooKeeper](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-ZooKeeper)
+*3. [Hbase](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Hbase)
+*4. [Hive](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Hive)
+# Manage Services
+# Hello world
+# Real Project
+# Trouble Shooting
+# In-depth
