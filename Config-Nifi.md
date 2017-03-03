@@ -18,3 +18,4 @@ to run locally, the host can be all empty, which means 0.0.0.0. In case it's par
 
 However, to make it work with other big data projects, more things still need to be configured. First of all, the path of core-site.xml,yarn-site.xml,hdfs-site.xml can be copied over from %hadoop_home%/conf to %nifi_home%/conf. so it knows where to cooperate with the hadoop instance.
 
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/nifitop.PNG]]
