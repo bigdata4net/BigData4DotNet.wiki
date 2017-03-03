@@ -82,5 +82,4 @@ start-all.cmd
 ```
 This will start four shell windows:
 NameNode, DataNode, ResourceManager, NodeManager
-[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/envariables.png]]
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/hadoopProcess.PNG]]
