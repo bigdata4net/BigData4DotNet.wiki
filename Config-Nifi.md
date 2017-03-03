@@ -20,14 +20,13 @@ However, to make it work with other big data projects, more things still need to
 
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/nifitop.PNG]]
 
-click on the 1, and 2 as shown above to open the operate's settings:
+Click on the 1, and 2 as shown above to open the operate's settings, and add the connections to other systems, for instance, RDBMS, HBase, Cassandra, Hive and so on.
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/processgroup.PNG]]
 
-The connections to other systems can be added here. For instance, RDBMS, HBase, Cassandra, Hive and so on. You might already notice that on the right top of the whole web content, there is a
+You might already notice that on the right top of the whole web content, there is a
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/nifisummary.PNG]]
 if clicking the control settings, it appears the same UI as the operate settings as mentioned above:
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/topnifisettings.PNG]]
-
 But they are different: The controller services added here are not visible to the operations.
 
 
