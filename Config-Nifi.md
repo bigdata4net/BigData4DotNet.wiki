@@ -19,3 +19,17 @@ to run locally, the host can be all empty, which means 0.0.0.0. In case it's par
 However, to make it work with other big data projects, more things still need to be configured. First of all, the path of core-site.xml,yarn-site.xml,hdfs-site.xml can be copied over from %hadoop_home%/conf to %nifi_home%/conf. so it knows where to cooperate with the hadoop instance.
 
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/nifitop.PNG]]
+
+click on the 1, and 2 as shown above to open the operate's settings:
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/processgroup.PNG]]
+
+The connections to other systems can be added here. For instance, RDBMS, HBase, Cassandra, Hive and so on. You might already notice that on the right top of the whole web content, there is a
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/nifisummary.PNG]]
+if clicking the control settings, it appears the same UI as the operate settings as mentioned above:
+[[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/topnifisettings.PNG]]
+
+But they are different: The controller services added here are not visible to the operations.
+
+
+
+
