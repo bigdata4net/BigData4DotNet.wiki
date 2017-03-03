@@ -1,0 +1,15 @@
+Welcome to the BigData4DotNet wiki!
+
+This wiki is a tutorial for C#.net developers to start with Apache Big Data Stack.
+
+1. Configuration
+
+2. Manage Services
+
+3. Hello world
+
+4. Real Project
+
+5. Trouble Shooting
+
+6. In-depth
