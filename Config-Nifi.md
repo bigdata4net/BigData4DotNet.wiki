@@ -25,7 +25,8 @@ Click on the 1, and 2 as shown above to open the operate's settings, and add the
 
 You might already notice that on the right top of the whole web content, there is a
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/nifisummary.PNG]]
-if clicking the control settings, it appears the same UI as the operate settings as mentioned above:
+
+If clicking the control settings, it appears the same UI as the operate settings as mentioned above:
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/topnifisettings.PNG]]
 But they are different: The controller services added here are not visible to the operations.
 
