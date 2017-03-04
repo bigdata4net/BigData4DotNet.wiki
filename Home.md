@@ -6,7 +6,7 @@ The whole Apache Hadoop stack is almost all about java/scala while scala is also
 
 However, developers can also choose to use it on windows as development environment, and Visual Studio as IDE. Actually, Since visual studio 2015, Azure Data Lake tools have great support for Hive, Pig, Storm. Visual Studio 2017 has built-in Azure Data Lake tool and R tools, as well as Python tools. In addition, the HDInsight tools can be used to work with Hortonworks sandbox and HDInsight instance on Azure.
 
-Moreover, the Apache Big data ecosystem support thrift RPC, so just like any other languages, C#/.NET can interact with thrift server without the IDE support. This means a C# program can submit query to hive, and receive query result, and so does other sub systems.
+Moreover, the Apache Big data ecosystem support thrift RPC and restful api, so just like any other languages, C#/.NET can interact with thrift server without the IDE support. This means a C# program can submit query to hive, and receive query result, and so does other sub systems.
 
 To prepare the environment, the system environment variables need to be done after untar the downloaded *.tar.gz files from apache.
 
