@@ -74,8 +74,13 @@ The minimum configuration is yarn.nodemanager.aux-services. The options can be m
     <value>C:/Users/myusername/staging</value>
   </property>
 ```
-After those settings done, 
+After those settings done, it's supposed to be enough to run. If it was on linux, it's true, but on windows, it will get permission issues. this issue can be solved by either building a native hadoop or download a winutils:
 
+[Build a native hadoop](https://wiki.apache.org/hadoop/Hadoop2OnWindows) 
+
+[Download winutils](https://github.com/steveloughran/winutils)
+
+Then run hadoop from cmd:
 ```shell
 cd C:\BIGDATA\hadoop-2.7.3\sbin
 start-all.cmd
