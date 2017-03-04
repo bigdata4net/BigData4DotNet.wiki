@@ -4,7 +4,12 @@
 * [ZooKeeper](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-ZooKeeper)
 * [Hbase](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Hbase)
 * [Hive](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Hive)
+* [Pig]
 * [NIFI](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Nifi)
+* [Cassandra]
+* [ElasticSearch]
+* [Storm]
+* [Spark]
 
 ### Manage Services
 ### Hello world
