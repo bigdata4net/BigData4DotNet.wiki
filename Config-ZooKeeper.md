@@ -1,12 +1,9 @@
 ##ZooKeeper is the underlying meta data managing platform.
 
-Hadoops depends on it to store the HA namenode jounal check.
+All the cluster sub systems use zooKeeper to store information for HA, or other shared information. For instance, Kafka depends on it to store the offset of subscriber groups.
 
-HBase depends on it to store the index
-
-Kafka depends on it to store the offset of subscriber groups.
-
-Unlike the other projects in the hadoop stack, its configuration file is not in xml format, but markdown syntax. The minimum config items are 
+Unlike the other projects in the hadoop stack, its configuration file is not in xml format, but markdown syntax. Simply copy the zoo_sample.cfg and rename to zoo.cfg.
+The minimum config items are
 dataDir=C:/BIGDATA/zookeeper-3.4.9/data
 clientPort=2181
 
@@ -40,3 +37,4 @@ clientPort=2181
 # Set to "0" to disable auto purge feature
 #autopurge.purgeInterval=1
 ```
+Then zookeeper will start service and listen on 2181.
