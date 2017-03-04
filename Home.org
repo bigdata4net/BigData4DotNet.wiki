@@ -16,7 +16,7 @@ set
 ```
 [[https://github.com/bigfunfork/BigData4DotNet/raw/master/img/envariables.png]]
 
-Important Notice: [mark] the JAVA_HOME cannot contain space in the path otherwise it may cause issues.[/mark]
+[mark]Important Notice:  the JAVA_HOME cannot contain space in the path otherwise it may cause issues.[/mark]
 
 Next the Path also needs to be updated to include the bin folder under %XXX_Home%. Then restart windows to make sure the environment vals take effect.
 
