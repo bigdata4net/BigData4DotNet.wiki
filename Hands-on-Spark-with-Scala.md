@@ -1,4 +1,6 @@
+To retrieve data from sql server, JDBC for SQL server needs to be downloaded and copy to the classpath, or simply add the jar to the project references. Also the auth.dll need to be in the execute path to work with the integrated security.
 
+Both SparkSession and SparkContext has a getOrCreate method, use this method to avoid multiple instances.
 
 ```scala
 
