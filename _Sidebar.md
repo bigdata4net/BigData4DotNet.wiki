@@ -10,6 +10,7 @@
 * [ElasticSearch](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-ElasticSearch)
 * [Storm](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Storm)
 * [Spark](https://github.com/bigfunfork/BigData4DotNet/wiki/Config-Spark)
+* [Kafka]
 
 ### Manage Services
 * [Start Hadoop](https://github.com/bigdata4net/BigData4DotNet/wiki/Start-Hadoop)
